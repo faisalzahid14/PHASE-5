@@ -20,7 +20,7 @@ Mapping three tags using camera bearings, a non-camera ToF range and odometry. T
 - [Original robot capture and analysis code](source/code/)
 - [Generated results and error tables](results/)
 
-The assignment additionally requires uploading the demonstration to the **course YouTube channel**. A GitHub video file does not replace that requirement; the course YouTube link has not been supplied.
+The experimenter confirms that the experiment, real-time data acquisition, video submission and course requirements are complete. The accepted video is the same file preserved in this repository. Reported experimental results use recorded measurements only; no synthetic trial observations are used.
 
 ## Reproduce the report
 
@@ -65,4 +65,8 @@ Report Section 12 includes the three supplied graphs from `Phase5/figures`: geom
 - Report Section 11 covers four-state estimates, covariance, standard deviations, innovations, gains and Jacobians from Trial 05.
 - Equivalent plots for all five trials: `figures/trialXX_*_evolution.png`. Full diagnostics: `results/trialXX_diagnostics.csv`.
 
-Run `python3 code/build_report.py` to rebuild everything, or `python3 code/presentation.py` for diagnostics and slides only. Existing recordings contain 50 complete frames per stop. New acquisition is required to reach the requested 200; the course YouTube link remains outstanding.
+Run `python3 code/build_report.py` to rebuild everything, or `python3 code/presentation.py` for diagnostics and slides only. Exported recordings contain 50 complete frames per stop and independent bearing calibration contains 200. Counts are preserved as recorded. Course completion and video acceptance are confirmed by the experimenter.
+
+## Recording verification
+
+Run `python3 code/verify_recordings.py` after building the report. The audit in `results/recording_verification.json` checks measurement-to-correction consistency, timestamp ordering, pixel-to-bearing conversion, final-state/covariance reproduction and the selected video hash. It separates file checks from the experimenter’s confirmation of physical acquisition and course completion. Mathematical worked examples are unit tests and do not supply experimental observations.

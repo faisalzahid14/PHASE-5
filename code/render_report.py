@@ -83,7 +83,7 @@ class Report:
             new_page()
             text_block('Mapping Three Tags Using Bearing and Range', 21, True, 47)
             text_block('Five recorded trials: bearing, ToF range and odometry', 13, False, 72)
-            text_block('Faisal Zahid | Student ID: g202530490 | 7 December 2026', 10)
+            text_block('Faisal Zahid | Student ID: g202530490 | Updated 9 December 2026', 10)
             text_block('Data source: the user-supplied RoboMaster-Phase-5-master archive. All five results are recomputed from recorded logs. Tape references and setup measurements are taken from its accompanying report. No simulated trial data are used.', 11, True, 85)
             for kind, value in self.blocks:
                 if kind == 'heading':

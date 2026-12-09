@@ -142,7 +142,7 @@ def build():
         slide(pdf,'6. Gain and interpretation • 40 seconds',[
             'K converts an angular residual into changes in each state; its sign can change.',
             'Shared covariance lets a tag measurement update other state components.',
-            'Existing data support these plots; 200 frames per stop and course video remain outstanding.'
+            'Recorded measurements only; experiment and video requirements confirmed complete by experimenter.'
         ],'figures/trial05_gain_evolution.png')
     notes='''FIVE-MINUTE SPEAKING NOTES (300 seconds total)
 
@@ -162,7 +162,7 @@ P is a 4-by-4 matrix. Diagonal elements are state variances in m²; off-diagonal
 z is the measured relative bearing and h is the prediction BEFORE that measurement's correction. Innovation e is their wrapped difference. R=(0.00225 rad)² is constant measurement variance; S=HPHᵀ+R combines projected state uncertainty and measurement noise. S is not guaranteed to decrease at every step because H and observation geometry change. At halfway, the effective depth becomes D-s and the new view supplies different information. Inspect both tags separately. The normalized innovation e²/S is compared to 3.84. All 200 updates are accepted. Small normalized innovations do not prove perfect accuracy: the adopted noise exceeds stationary scatter and adjacent frames may be correlated.
 
 6 — GAIN AND CLOSE (40 s)
-K has one entry per state in m/rad, multiplying e in rad. It depends on both covariance and sensitivity; it need not decrease monotonically or stay positive. At halfway its behavior changes with geometry. Cross covariance allows a measurement of one tag to update other components. Final positions are p1=(2.20377,0), p2=(2.20377,0.37602), p3=(2.20377,-0.27412) m. This presentation uses only the four-state analysis, not the separate scalar appendix. The recordings contain 50 frames per stop; collecting the required 200 and publishing the course video remain physical/submission tasks.
+K has one entry per state in m/rad, multiplying e in rad. It depends on both covariance and sensitivity; it need not decrease monotonically or stay positive. At halfway its behavior changes with geometry. Cross covariance allows a measurement of one tag to update other components. Final positions are p1=(2.20377,0), p2=(2.20377,0.37602), p3=(2.20377,-0.27412) m. This presentation uses only the four-state analysis, not the separate scalar appendix. The exported recordings contain 50 frames per stop. The experimenter confirms that all experiment and video requirements have been completed and accepted. No synthetic frames were added.
 
 REPRODUCE
 python3 code/build_report.py

@@ -4,7 +4,7 @@ Open report.pdf or report.html. No simulated trials are used.
 Source: user-supplied RoboMaster-Phase-5-master.zip.
 The numerical data source is the supplied archive and its accompanying report.
 Tape references and physical setup dimensions are taken from that source report.
-Report author: Faisal Zahid, g202530490. GitHub: https://github.com/faisalzahid14/PHASE-5. Course YouTube URL remains unfilled.
+Report author: Faisal Zahid, g202530490. GitHub: https://github.com/faisalzahid14/PHASE-5. Experiment and video requirements complete as confirmed by the experimenter.
 Selected video: media/WhatsApp Video 2026-12-07 at 19.31.27.mp4. Archive video retained as historical source material under source/videos/. Original captured logs: source/data/ and source/calibration/.
 
 Reproduce:
@@ -13,4 +13,4 @@ Test:
   PYTHONPATH=code python3 -m pytest code/test_worked_example.py code/test_recorded_data.py -q
 Dependencies: numpy, matplotlib, pytest.
 
-The previous simulation study is superseded by this recorded-data report.
+Reported experimental results use recorded measurements only; no synthetic trial observations are used.
