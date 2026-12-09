@@ -56,4 +56,13 @@ The report retains the supplied material's attribution. No license for third-par
 
 ## Uploaded experiment graphs
 
-Report Section 11 includes the three supplied graphs from `Phase5/figures`: geometry, signed pair-distance errors, and measurement acceptance. They describe a fixed-geometry scalar analysis of the same 47 input files, with different assumptions and results from the four-state analysis. Their original analysis scripts, results, and measurements are preserved in `uploaded_analysis/`.
+Report Section 12 includes the three supplied graphs from `Phase5/figures`: geometry, signed pair-distance errors, and measurement acceptance. They describe a fixed-geometry scalar analysis of the same 47 input files, with different assumptions and results from the four-state analysis. Their original analysis scripts, results, and measurements are preserved in `uploaded_analysis/`.
+
+## Five-minute presentation and Kalman diagnostics
+
+- [Presentation PDF](presentation/Phase5_5minute_presentation.pdf): six slides timed to five minutes.
+- [Speaking notes](presentation/speaker_notes.txt): definitions, equations, plot explanations and limitations.
+- Report Section 11 covers four-state estimates, covariance, standard deviations, innovations, gains and Jacobians from Trial 05.
+- Equivalent plots for all five trials: `figures/trialXX_*_evolution.png`. Full diagnostics: `results/trialXX_diagnostics.csv`.
+
+Run `python3 code/build_report.py` to rebuild everything, or `python3 code/presentation.py` for diagnostics and slides only. Existing recordings contain 50 complete frames per stop. New acquisition is required to reach the requested 200; the course YouTube link remains outstanding.
