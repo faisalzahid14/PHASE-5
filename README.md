@@ -53,3 +53,7 @@ The recorded dataset was supplied as `RoboMaster-Phase-5-master.zip`. Its accomp
 The selected eight-second video was supplied separately as `WhatsApp Video 2026-12-07 at 19.31.27.mp4`. It shows a different setup from the recorded archive and is not synchronized to its trial logs. It is included as a demonstration, not as evidence that its footage generated the five numerical results. Its hash and technical metadata are recorded in [media/video_metadata.json](media/video_metadata.json). The earlier archive video is retained under `source/videos/` as historical source material.
 
 The report retains the supplied material's attribution. No license for third-party source material is inferred or granted by this repository.
+
+## Uploaded experiment graphs
+
+Report Section 11 includes the three supplied graphs from `Phase5/figures`: geometry, signed pair-distance errors, and measurement acceptance. They describe a fixed-geometry scalar analysis of the same 47 input files, with different assumptions and results from the four-state analysis. Their original analysis scripts, results, and measurements are preserved in `uploaded_analysis/`.
