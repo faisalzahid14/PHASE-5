@@ -70,3 +70,9 @@ Run `python3 code/build_report.py` to rebuild everything, or `python3 code/prese
 ## Recording verification
 
 Run `python3 code/verify_recordings.py` after building the report. The audit in `results/recording_verification.json` checks measurement-to-correction consistency, timestamp ordering, pixel-to-bearing conversion, final-state/covariance reproduction and the selected video hash. It separates file checks from the experimenter’s confirmation of physical acquisition and course completion. Mathematical worked examples are unit tests and do not supply experimental observations.
+
+## Six-slide presentation
+
+[Four-state EKF slides](presentation_today/Phase5_four_state_6slides.pdf) · [Speaking notes](presentation_today/Phase5_four_state_notes.txt)
+
+Six slides matching the supplied reference structure, using recorded Trial 05: covariance, state evolution, innovations and gating, gain, prediction/correction, and arena. This is the written-assignment / Lecture 14A four-state method. The exported recordings contain 50 frames per stop. Numerical checks are in `presentation_today/Phase5_four_state_checked_values.json`.
